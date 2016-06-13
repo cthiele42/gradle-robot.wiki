@@ -9,3 +9,9 @@ By adding the following line to the gradle script, documentation for all provide
 
     libdoc.addAllProvided()
  
+# Changing the output directory
+By setting the task property _outputdir_ the directory where the generated documentation will be stored can be changed. The provided path can be relative to the project root.
+The following will store the library documentation under _robot-indices_:
+
+   libdoc.outputdir = 'robot-indices'
+
