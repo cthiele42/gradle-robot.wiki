@@ -7,3 +7,5 @@ Simply add the following to your gradle script to be able to use the gradle-robo
     }
 
 # Simplest way to run Robot tests
+Put some robot tests under _src/test/acceptancetest_ and execute the task _runrobot_.
+The test reports will be put under _build/robot-results_.
