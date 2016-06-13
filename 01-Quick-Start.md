@@ -20,4 +20,4 @@ The task _libdoc_ generates keyword library documentation. To generate the HTML 
 and execute the task _libdoc_.
 The library documentation will be stored in _build/robot-libdoc_.
 
-... more baout the [libdoc Task](03-libdoc-Task)
+... more about the [libdoc Task](03-libdoc-Task)
