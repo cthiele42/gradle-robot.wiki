@@ -2,3 +2,5 @@ gradle-robot is a Gradle plugin for using the [Robot Framework](http://robotfram
 based acceptance tests out of the box with Gradle.
 
 [Quick Start](Quick-Start)
+[runrobot Task](runrobot-Task)
+[libdoc Task](libdoc-Task)
