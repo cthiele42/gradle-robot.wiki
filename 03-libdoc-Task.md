@@ -20,3 +20,9 @@ The libdoc task can scan the classpath for Java based keyword libraries and gene
 
     libdoc.addAllJavaLibsFromClasspath()
 
+# Generating documentation from resources
+The libdoc task scans directories for resource based keyword libraries. For all files with the extension _.robot_ a html documentation file will be generated.
+With the following line the directory _resources_ will be scanned for keyword libraries:
+
+    libdoc.addAllResourcesFromDirectory('resources')
+
