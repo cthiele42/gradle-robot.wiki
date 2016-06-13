@@ -11,7 +11,7 @@ Put some robot tests under _src/test/acceptancetest_ and execute the task _runro
 The test reports will be stored in _build/robot-results_.
 
 # Generating keyword library documentation
-The task _libdoc_ generates keyword library documentation. To generate the HTML documentation for all provided libraries, simple add the following line to your gradle script
+The task _libdoc_ generates keyword library documentation. To generate the HTML documentation for all provided libraries, simply add the following line to your gradle script
 
     libdoc.addAllProvided()
 
