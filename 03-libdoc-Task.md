@@ -15,3 +15,8 @@ The following will store the library documentation under _robot-indices_:
 
    libdoc.outputdir = 'robot-indices'
 
+# Generating documentation for all Java based libraries found on classpath
+The libdoc task can scan the classpath for Java based keyword libraries and generates documentation for all libraries found. This can be enabled by the following line:
+
+    libdoc.addAllJavaLibsFromClasspath()
+
