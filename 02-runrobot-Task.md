@@ -1,5 +1,5 @@
 # Default behavior
-By default the task _runrobot_ search for robot test descriptions in the directory _src/test/acceptancetest_ and stores resulting reports in _build/robot-results_.
+By default the task _runrobot_ runs all test descriptions found in the directory _src/test/acceptancetest_ and stores resulting report in _build/robot-results_.
 
 # Changing the output directory
 By setting the task property _outputdir_ the output directory can be changed.
