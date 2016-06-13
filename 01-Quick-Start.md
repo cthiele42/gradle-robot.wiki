@@ -10,6 +10,8 @@ Simply add the following to your gradle script to be able to use the gradle-robo
 Put some robot tests under _src/test/acceptancetest_ and execute the task _runrobot_.
 The test reports will be stored in _build/robot-results_.
 
+... more about the [runrobot Task](02-runrobot-Task)
+
 # Generating keyword library documentation
 The task _libdoc_ generates keyword library documentation. To generate the HTML documentation for all provided libraries, simply add the following line to your gradle script
 
@@ -17,3 +19,5 @@ The task _libdoc_ generates keyword library documentation. To generate the HTML 
 
 and execute the task _libdoc_.
 The library documentation will be stored in _build/robot-libdoc_.
+
+... more baout the [libdoc Task](03-libdoc-Task)
