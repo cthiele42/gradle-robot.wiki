@@ -1,3 +1,5 @@
+The runrobot task is of type _org.roboscratch.gradle.RunRobot_.
+
 # Default behavior
 By default the task _runrobot_ runs all test descriptions found in the directory _src/test/acceptancetest_ and stores resulting report in _build/robot-results_.
 
