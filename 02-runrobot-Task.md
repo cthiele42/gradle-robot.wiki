@@ -24,6 +24,7 @@ log |
 
 
 ## Methods
+The _runrobot_ task does not provide any method.
 
 # Default behavior
 By default the task _runrobot_ runs all test descriptions found in the directory _src/test/acceptancetest_ and stores resulting report in _build/robot-results_.
