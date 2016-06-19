@@ -4,8 +4,8 @@ The _runrobot_ task is of type _org.roboscratch.gradle.RunRobot_.
 ## Properties
 Name | Description 
 --- | ---
-outputdir | The default is _build/robot-results_. The directory to store report and log files. Can be relative to the project directory. See [Robot Framework user Guide - Output Directory](http://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html#output-directory)
-data_sources | The default is _src/test/acceptancetest_. 
+outputdir | The default is _build/robot-results_. The directory to store report and log files. Can be relative to the project directory. See [Robot Framework User Guide - Output Directory](http://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html#output-directory)
+data_sources | The default is _src/test/acceptancetest_. One or multiple test description files or directories containing test description files. Pathes can be relative to the project directory. A single string or an array of strings can be passed. See [Robot Framework User Guide - Specifying test data to be executed](http://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html#specifying-test-data-to-be-executed)
 variablefiles | 
 variables | 
 ignoreFailures | 
