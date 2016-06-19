@@ -3,7 +3,7 @@ The plugin is published on the [Gradle Plugin Portal](https://plugins.gradle.org
 Simply add the following to your gradle script to be able to use the gradle-robot plugin:
 
     plugins {
-      id "org.roboscratch.robot" version "0.1.0"
+      id "org.roboscratch.robot" version "0.1.1"
     }
 
 # Simplest way to run Robot tests
